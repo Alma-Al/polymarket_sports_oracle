@@ -1,0 +1,9 @@
+{
+  "all_789_assigned": true,
+  "all_source_markets_assigned": true,
+  "cutoffs_match_source": true,
+  "exactly_263_each": true,
+  "labels_match_source": true,
+  "no_market_assigned_twice": true,
+  "passed": true
+}
